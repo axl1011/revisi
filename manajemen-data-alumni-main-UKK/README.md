@@ -50,7 +50,7 @@ Proyek ini mendukung operasi CRUD (Create, Read, Update, Delete) dan akan dikemb
 ## ⚙️ Cara Menjalankan di Lokal
 
 1. Clone repository:
-   git clone https://github.com/axl1011/manajemen-data-alumni.git
+   git clone https://github.com/axl1011/manajemen-data-alumni-main-ukk.git
 
 2. Pindahkan folder ke:
    C:\xampp\htdocs\manajemen-data-alumni
