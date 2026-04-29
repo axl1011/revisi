@@ -3,95 +3,105 @@
 Aplikasi web sederhana untuk mengelola data alumni sekolah menggunakan PHP Native dan MySQL.
 Proyek ini mendukung operasi CRUD (Create, Read, Update, Delete) dan akan dikembangkan lebih lanjut dengan fitur multi-level user (Admin, Super Admin, User).
 
-------------------------------------------------------------
-🚀 Fitur
-------------------------------------------------------------
-- Tampilkan daftar data alumni
-- Tambah data alumni baru
-- Edit data alumni
-- Hapus data alumni
-- (Dalam pengembangan) Login multi-level user
-- Desain sederhana dengan native CSS
+---
 
-------------------------------------------------------------
-🗂️ Struktur Folder
-------------------------------------------------------------
+## 🚀 Fitur
+
+* Tampilkan daftar data alumni
+* Tambah data alumni baru
+* Edit data alumni
+* Hapus data alumni
+* Sistem login multi-level user (Admin & User)
+* Pencarian data alumni
+* Desain sederhana dengan native CSS
+
+---
+
+## 🗂️ Struktur Folder
+
 ```
 /manajemen-data-alumni
 │
-├── koneksi.php          # File koneksi ke database
-├── dashboard.php        # Halaman utama daftar alumni
-├── tambah.php           # Form tambah data alumni
-├── edit.php             # Form edit data alumni
-├── delete.php           # Proses hapus data alumni
-├── index.php            # Halaman login
-├── style/               # Semua CSS
-├── screenshots/         # Preview Tampilan Website
-└── database/            # Database
+├── koneksi.php
+├── dashboard_admin.php
+├── dashboard_user.php
+├── tambah.php
+├── edit.php
+├── delete.php
+├── login.php
+├── register.php
+├── logout.php
+├── style/
+├── screenshots/
+└── database/
 ```
 
-------------------------------------------------------------
-🧰 Teknologi yang Digunakan
-------------------------------------------------------------
-- PHP 8+ (Native)
-- MySQL / MariaDB
-- HTML5 & CSS3
-- XAMPP (untuk server lokal)
+---
 
-------------------------------------------------------------
-⚙️ Cara Menjalankan di Lokal
-------------------------------------------------------------
+## 🧰 Teknologi yang Digunakan
+
+* PHP 8+ (Native)
+* MySQL / MariaDB
+* HTML5 & CSS3
+* XAMPP (Local Server)
+
+---
+
+## ⚙️ Cara Menjalankan di Lokal
+
 1. Clone repository:
-   git clone https://github.com/BintangSry/manajemen-data-alumni.git
+   git clone https://github.com/axl1011/manajemen-data-alumni.git
 
-2. Pindahkan folder proyek ke direktori htdocs XAMPP:
+2. Pindahkan folder ke:
    C:\xampp\htdocs\manajemen-data-alumni
 
-3. Jalankan XAMPP, lalu start Apache dan MySQL
+3. Jalankan XAMPP (Apache & MySQL)
 
-4. Buka phpMyAdmin, buat database baru:
+4. Buka phpMyAdmin lalu buat database:
    db_alumni
 
-5. Import file db_alumni.sql ke database tersebut
+5. Import file SQL dari folder database
 
 6. Jalankan di browser:
    http://localhost/manajemen-data-alumni/
 
-------------------------------------------------------------
-📸 Preview Tampilan
-------------------------------------------------------------
-![Preview Website](screenshots/dashboard.png)  
+---
 
-------------------------------------------------------------
-💡 Rencana Pengembangan
-------------------------------------------------------------
-- Sistem login multi-level user (Admin, Super Admin, User)
-- Pencarian & filter data alumni
-- Desain ulang menggunakan Tailwind CSS
-- Export data ke Excel / PDF
-- Responsive layout untuk mobile
+## 📸 Preview Tampilan
 
-------------------------------------------------------------
-🔐 LOGIN DEFAULT
-------------------------------------------------------------
-
-| Username        | Password  |
-|-------------|---------- |
-| superadmin  | superadmin |
-| admin       | admin  |
-| user        | user   |
-
-💡 Kamu bisa mengedit atau menambahkan akun baru melalui database.
+![Preview Website](screenshots/dashboard.png)
 
 ---
-👨‍💻 Author
-------------------------------------------------------------
-Bintang Surya Nugraha
-Fullstack Developer | PHP & React Enthusiast
 
-Email: bintangsry31@gmail.com
-GitHub: https://github.com/BintangSry
+## 💡 Rencana Pengembangan
 
-------------------------------------------------------------
+* Role tambahan (Super Admin)
+* Sistem keamanan (password hash)
+* Export ke Excel / PDF
+* UI menggunakan Tailwind CSS
+* Responsive mobile
+
+---
+
+## 🔐 LOGIN DEFAULT
+
+| Username | Password |
+| -------- | -------- |
+| admin    | admin    |
+| user     | user     |
+
+💡 Kamu bisa menambahkan akun baru melalui fitur register.
+
+---
+
+## 👨‍💻 Author
+
+Ahmad Axl Baldwin Bonaparte
+Fullstack Developer (Learning Phase 🚀)
+
+📧 Email: [ahmadaxlbb@gmail.com](mailto:ahmadaxlbb@gmail.com)
+🌐 GitHub: https://github.com/axl1011
+
+---
 
 Made with ❤️ using PHP Native
